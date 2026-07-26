@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/config-loader",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Layered source orchestration, interpolation, validation, and provenance.",
   "keywords": [
     "config",
